@@ -28,5 +28,5 @@ link "$HOME/dotfiles/helix" "$HOME/.config/helix"
 link "$HOME/dotfiles/tmux.conf" "$HOME/.tmux.conf"
 link "$HOME/dotfiles/config.fish" "$HOME/.config/fish/config.fish"
 link "$HOME/dotfiles/nushell/config.nu" "$HOME/.config/nushell/config.nu"
+link "$HOME/dotfiles/claude/rules/github.md" "$HOME/.claude/rules/github.md"
 link "$HOME/dotfiles/claude/rules/story-workspaces.md" "$HOME/.claude/rules/story-workspaces.md"
-

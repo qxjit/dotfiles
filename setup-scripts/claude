@@ -3,3 +3,7 @@
 set -e
 
 "$HOME/dotfiles/setup-scripts/claude-install.sh"
+
+if ! claude mcp get github >/dev/null 2>&1; then
+  claude mcp add-json --scope user github '{"type":"http","url":"https://api.githubcopilot.com/mcp/","headersHelper":"'"$HOME"'/dotfiles/bin/github-mcp-headers"}'
+fi

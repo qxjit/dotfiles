@@ -1,0 +1,3 @@
+#!/bin/sh
+token=$(gh auth token) || exit 1
+printf '{"Authorization":"Bearer %s","X-MCP-Toolsets":"pull_requests,actions,context"}\n' "$token"

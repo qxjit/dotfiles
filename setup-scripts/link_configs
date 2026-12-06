@@ -19,6 +19,7 @@ mkdir -p "$HOME/.config/fish"
 # Only config.nu is linked, not the whole directory: nushell writes env.nu and
 # history.txt in here too, and neither belongs in the repo.
 mkdir -p "$HOME/.config/nushell"
+mkdir -p "$HOME/.claude/rules"
 
 link "$HOME/dotfiles/kitty" "$HOME/.config/kitty"
 link "$HOME/dotfiles/alacritty" "$HOME/.config/alacritty"
@@ -27,4 +28,5 @@ link "$HOME/dotfiles/helix" "$HOME/.config/helix"
 link "$HOME/dotfiles/tmux.conf" "$HOME/.tmux.conf"
 link "$HOME/dotfiles/config.fish" "$HOME/.config/fish/config.fish"
 link "$HOME/dotfiles/nushell/config.nu" "$HOME/.config/nushell/config.nu"
+link "$HOME/dotfiles/claude/rules/story-workspaces.md" "$HOME/.claude/rules/story-workspaces.md"
 

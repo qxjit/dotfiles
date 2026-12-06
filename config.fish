@@ -51,3 +51,5 @@ set --export BUN_INSTALL "$HOME/.bun"
 set --export PATH $BUN_INSTALL/bin $PATH
 
 set --export QUOLL_DIR "$HOME/work/exfresso/engineering-log/stories:$HOME/work/exfresso/engineering-log/epics:$HOME/work/exfresso/engineering-log/repos:$HOME/work/qxjit/engineering-log"
+
+set --export mothership_pre_cleanup_hook $HOME/work/exfresso/review-reflection/scripts/push-remax-notes

@@ -3,7 +3,7 @@ const command = ["/home/qxjit/.bun/bin/bun","/home/qxjit/work/ptyparty/ponpoko/s
 export type PonpokoOptions = { deal?: string; catchUp?: string; leader?: string };
 
 export default function ponpoko(options: PonpokoOptions = {}) {
-  const deal = { popup: [...command, "deal"], name: "your move", width: 95, height: 75 };
+  const deal = { popup: [...command, "deal"], name: "in flight", width: 95, height: 75 };
   const catchUp = { popup: [...command, "deal", "--unseen"], name: "catch up", width: 95, height: 75 };
   const thisTab = { popup: [...command, "deal", "--tab"], name: "this tab", width: 95, height: 75 };
   const reviews = [...command, "tab", "--reviews"];
